@@ -1,0 +1,13 @@
+tensorflow
+keras
+shap>=0.40.0
+lime>=0.2.0
+numpy>=1.20.0
+matplotlib>=3.4.0
+Pillow>=8.0.0
+scikit-image>=0.18.0
+rasterio>=1.2.0
+rioxarray>=0.14.0
+pystac-client>=0.7.0
+transformers>=4.0.0
+torch>=1.10.0
